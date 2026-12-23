@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Kourier
+Exec=Kourier
+Icon=kde
+Type=Application
+Terminal=false
+Categories=Utility
